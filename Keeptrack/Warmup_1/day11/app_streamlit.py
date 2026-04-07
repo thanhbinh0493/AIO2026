@@ -6,7 +6,7 @@ def main():
     number = st.number_input("Enter the number:", min_value=0, max_value=900)
     if st.button("Calculate"):
         result = fact(number)
-        st.writer(f"The factorial of {number} is {result}")
+        st.write(f"The factorial of {number} is {result}")
 
 if __name__ == "__main__":
     main()
